@@ -13,6 +13,20 @@ This project is developed by The Shubh Sandbox to provide practical Python utili
 5. Update documentation when necessary.
 6. Use meaningful commit messages.
 
+## Branch Naming Convention
+
+Use consistent branch prefixes to make the purpose of each branch clear.
+
+- `feature/` - For adding new functionality.
+- `bugfix/` - For fixing existing bugs.
+- `docs/` - For documentation changes.
+
+Examples:
+
+- `feature/json-validator`
+- `bugfix/csv-upload-error`
+- `docs/update-installation-guide`
+
 ## Development Workflow
 
 1. Clone the repository.
